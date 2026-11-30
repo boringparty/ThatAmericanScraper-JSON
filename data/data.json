@@ -30672,7 +30672,7 @@
         "number": 0,
         "number_text": "Prologue",
         "title": "Prologue",
-        "summary": "Ira talks to John Biewen about how remarkable it is that he could grow up in a town and never learn about the most significant event in its history. This show about Native Americans and settlers was first broadcast on Thanksgiving weekend 2012, on the 150th anniversary of the war. John Biewen is director of the audio program at the Center for Documentary Studies at Duke University. He hosts the podcast Scene on Radio .",
+        "summary": "Ira talks to John Biewen about how remarkable it is that he could grow up in a town and never learn about the most significant event in its history. This show about Native Americans and settlers was first broadcast on Thanksgiving weekend 2012, on the 150th anniversary of the war. John Biewen is Director of Storytelling at the Kenan Institute for Ethics at Duke University. He hosts the podcast Scene on Radio .",
         "duration": 4,
         "contributors": [
           "John Biewen"
@@ -30682,7 +30682,7 @@
         "number": 1,
         "number_text": "Act One",
         "title": "Act One: Act One",
-        "summary": "John meets up with Gwen Westerman , a Dakota woman who moved to Mankato twenty years ago, also having no idea about its history. Together they travel to historic sites across Minnesota, reconstructing the story of what led to the war between the Dakota and the settlers. Gwen is a professor at Minnesota State University, Mankato, and co-author of the book Mni Sota Makoce: The Land of the Dakota .",
+        "summary": "John meets up with Gwen Westerman , a Dakota woman who moved to Mankato twenty years ago and has no idea about its history. Together, they travel to historic sites across Minnesota, reconstructing the story of what led to the war between the Dakota and the settlers. Gwen is a professor at Minnesota State University, Mankato, and co-author of the book Mni Sota Makoce: The Land of the Dakota .",
         "duration": 25,
         "contributors": []
       },
@@ -30690,7 +30690,7 @@
         "number": 2,
         "number_text": "Act Two",
         "title": "Act Two: Act Two",
-        "summary": "John continues the story of the Dakota War of 1862, and how it resulted in the expulsion of the Dakota people from the state of Minnesota. Then John goes back to his hometown to see how this history is being taught today. He speaks with historian Mary Wingerd, author of North Country: The Making of Minnesota , about why so many people — including both of them — grew up in Minnesota and heard so little about the war. And he witnesses Dakota people, on the 150th anniversary of the war, crossing the state line and returning to Minnesota.",
+        "summary": "John continues the story of the Dakota War of 1862 and how it led to the expulsion of the Dakota people from Minnesota. Then John returns to his hometown to see how this history is taught today. He speaks with historian Mary Wingerd about why so many people, including both of them, grew up in Minnesota and heard so little about the war. And he witnesses Dakota people, on the 150th anniversary of the war, crossing the state line and returning to Minnesota. Mary Wingerd is the author of North Country: The Making of Minnesota .",
         "duration": 26,
         "contributors": []
       }
@@ -30711,6 +30711,46 @@
               "number_text": "Prologue",
               "title": "Prologue",
               "summary": "Ira talks to John Biewen about how remarkable it is that he could grow up in a town and never learn about the most significant event in its history. This show about Native Americans and settlers was first broadcast on Thanksgiving weekend 2012, on the 150th anniversary of the war. John Biewen is director of the audio program at the Center for Documentary Studies at Duke University. He hosts the podcast Scene on Radio .",
+              "duration": 4,
+              "contributors": [
+                "John Biewen"
+              ]
+            },
+            {
+              "number": 1,
+              "number_text": "Act One",
+              "title": "Act One: Act One",
+              "summary": "John meets up with Gwen Westerman , a Dakota woman who moved to Mankato twenty years ago, also having no idea about its history. Together they travel to historic sites across Minnesota, reconstructing the story of what led to the war between the Dakota and the settlers. Gwen is a professor at Minnesota State University, Mankato, and co-author of the book Mni Sota Makoce: The Land of the Dakota .",
+              "duration": 25,
+              "contributors": []
+            },
+            {
+              "number": 2,
+              "number_text": "Act Two",
+              "title": "Act Two: Act Two",
+              "summary": "John continues the story of the Dakota War of 1862, and how it resulted in the expulsion of the Dakota people from the state of Minnesota. Then John goes back to his hometown to see how this history is being taught today. He speaks with historian Mary Wingerd, author of North Country: The Making of Minnesota , about why so many people — including both of them — grew up in Minnesota and heard so little about the war. And he witnesses Dakota people, on the 150th anniversary of the war, crossing the state line and returning to Minnesota.",
+              "duration": 26,
+              "contributors": []
+            }
+          ],
+          "explicit": false,
+          "image": {
+            "url": "https://www.thisamericanlife.org/sites/default/files/styles/uncropped/public/episodes/images/mankato.jpg?itok=3bPOwAnY",
+            "credit": null
+          }
+        }
+      },
+      {
+        "timestamp": "Mon, 30 Nov 2026 19:36:47 +0000",
+        "data": {
+          "title": "Little War on the Prairie",
+          "synopsis": "Growing up in Mankato, Minnesota, John Biewen says nobody ever talked about the most important historical event ever to happen there: in 1862, it was the site of the largest mass execution in U.S. history. Thirty-eight Dakota Indians were hanged after a war with white settlers. John went back to Minnesota to figure out what really happened.",
+          "acts": [
+            {
+              "number": 0,
+              "number_text": "Prologue",
+              "title": "Prologue",
+              "summary": "Ira talks to John Biewen about how remarkable it is that he could grow up in a town and never learn about the most significant event in its history. This show about Native Americans and settlers was first broadcast on Thanksgiving weekend 2012, on the 150th anniversary of the war. John Biewen is director of the audio program at the Center for Documentary Studies at Duke University. He hosts the podcast Scene on Radio .",
               "duration": 4,
               "contributors": [
                 "John Biewen"
