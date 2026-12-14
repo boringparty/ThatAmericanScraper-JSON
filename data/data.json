@@ -57235,5 +57235,51 @@
         }
       }
     ]
+  },
+  {
+    "title": "The Big Blob of Compute",
+    "number": "903",
+    "original_air_date": "Fri, 11 Dec 2026 00:00:00 +0000",
+    "episode_url": "https://www.thisamericanlife.org/903/the-big-blob-of-compute",
+    "explicit": false,
+    "synopsis": "The secret plan to create a godlike superintelligence lands in a small town in southern Michigan.",
+    "download": "https://npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/2e7356fc-b807-444b-bcb6-8375facf85c5/audio/128/default.mp3",
+    "download_clean": null,
+    "image": {
+      "url": "https://www.thisamericanlife.org/sites/default/files/styles/landscape/public/episodes/images/tal-903-bigblobofcompute-jeffhinchee.jpg?itok=BNJMNV0q",
+      "credit": null
+    },
+    "acts": [
+      {
+        "number": 0,
+        "number_text": "Prologue",
+        "title": "Prologue",
+        "summary": "Guest host Zoe Chace interviews tech reporter Kevin Roose about a secret document he obtained from the vaults of OpenAI, written by Dario Amodei before he went on to start Anthropic. In it, Amodei laid out the recipe for artificial general intelligence, then tried to keep it under wraps. The insight was simple: if you want to make your model smarter, make it bigger. The result was data centers popping up all over the country, causing chaos at the most local levels of government.",
+        "duration": 9,
+        "contributors": [
+          "Zoe Chace"
+        ]
+      },
+      {
+        "number": 1,
+        "number_text": "Act One",
+        "title": "Act One: Act One",
+        "summary": "Zoe Chace walks us through what happens when the big blob of compute shows up in the city of Mason, Michigan, and how it pits neighbor against neighbor. The city manager works on an ordinance to regulate data centers, and people in town assume she and the mayor are in cahoots with the land developer.",
+        "duration": 26,
+        "contributors": []
+      },
+      {
+        "number": 2,
+        "number_text": "Act Two",
+        "title": "Act Two: Act Two",
+        "summary": "Zoe Chace continues our story. The beleaguered Mason city manager discovers that cities and townships all over the state are passing things just to calm things down at their own meetings. Lawn signs go up calling for her to be fired.  Finally, election day comes in Mason.",
+        "duration": 17,
+        "contributors": []
+      }
+    ],
+    "published_dates": [
+      "Sun, 20 Dec 2026 00:00:00 +0000"
+    ],
+    "revisions": []
   }
 ]
