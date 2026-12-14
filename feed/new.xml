@@ -5,12 +5,25 @@
     <link>https://www.thisamericanlife.org</link>
     <description><![CDATA[Only new episodes!]]></description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 13 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate>
     <generator>generateFeed_new.py</generator>
     <itunes:author>This American Life</itunes:author>
     <itunes:summary><![CDATA[Only new episodes!]]></itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://i.imgur.com/JifU3O4.png" />
+    <item>
+      <title><![CDATA[903: The Big Blob of Compute]]></title>
+      <link>https://www.thisamericanlife.org/903/the-big-blob-of-compute</link>
+      <guid isPermaLink="false">https://www.thisamericanlife.org/903/the-big-blob-of-compute</guid>
+      <description><![CDATA[The secret plan to create a godlike superintelligence lands in a small town in southern Michigan.]]></description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/2e7356fc-b807-444b-bcb6-8375facf85c5/audio/128/default.mp3" length="0" type="audio/mpeg" />
+      <itunes:title><![CDATA[903: The Big Blob of Compute]]></itunes:title>
+      <itunes:summary><![CDATA[The secret plan to create a godlike superintelligence lands in a small town in southern Michigan.]]></itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>903</itunes:episode>
+      <itunes:image href="https://www.thisamericanlife.org/sites/default/files/styles/landscape/public/episodes/images/tal-903-bigblobofcompute-jeffhinchee.jpg?itok=BNJMNV0q" />
+    </item>
     <item>
       <title><![CDATA[902: The Missing Minutes]]></title>
       <link>https://www.thisamericanlife.org/902/the-missing-minutes</link>
