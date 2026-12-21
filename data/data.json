@@ -57281,5 +57281,65 @@
       "Sun, 20 Dec 2026 00:00:00 +0000"
     ],
     "revisions": []
+  },
+  {
+    "title": "There’s a Word for That",
+    "number": "904",
+    "original_air_date": "Fri, 18 Dec 2026 00:00:00 +0000",
+    "episode_url": "https://www.thisamericanlife.org/904/theres-a-word-for-that",
+    "explicit": true,
+    "synopsis": "The chaos, or the magic, that can come from a single word.",
+    "download": "https://npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/d082de6b-9a3b-4309-a6d4-08afe41a8a13/audio/128/default.mp3",
+    "download_clean": "https://www.thisamericanlife.org/sites/default/files/audio/upload/schedule/clean/904.mp3",
+    "image": {
+      "url": "https://www.thisamericanlife.org/sites/default/files/styles/large_portrait/public/episodes/images/tal-904-thereawordforthat-daniedrankwalter.jpg?itok=Gx8Nwq8H",
+      "credit": null
+    },
+    "acts": [
+      {
+        "number": 0,
+        "number_text": "Prologue",
+        "title": "Prologue",
+        "summary": "Guest host Tobin Low talks to producer Valerie Kipnis about the word her mother mistakenly said instead of “blowout” for years, which led to very awkward consequences.",
+        "duration": 6,
+        "contributors": [
+          "Tobin Low"
+        ]
+      },
+      {
+        "number": 1,
+        "number_text": "Act One",
+        "title": "Act One: Grandmother Tongue",
+        "summary": "From a young age, Sabrina Wu was their grandmother’s imperfect translator. After their grandmother got in a car accident, Sabrina decided it was time to come out to her. The only problem was that Sabrina didn’t know all the words to explain. So Sabrina sat down with their grandmother again, this time with a translator, to finish the conversation.",
+        "duration": 24,
+        "contributors": [
+          "Tobin Low"
+        ]
+      },
+      {
+        "number": 2,
+        "number_text": "Act Two",
+        "title": "Act Two: Homo se Dice?",
+        "summary": "Hugh Ryan was a closeted seventh grader who loved his middle school Spanish teacher. That changed the day a classmate called him an offensive word, and his teacher responded with an unforgettable lesson. Hugh is the author of My Bad: A Personal History of the Queer Nineties and Beyond .",
+        "duration": 12,
+        "contributors": [
+          "Tobin Low"
+        ]
+      },
+      {
+        "number": 3,
+        "number_text": "Act Three",
+        "title": "Act Three: The Details Are Left Up To The Reader",
+        "summary": "Mathematicians were left reeling when OpenAI released 722 high-level math papers that solved problems that no one had been able to solve for decades, or even a century. David Kestenbaum talked with a lot of mathematicians who told him something surprising: the papers were basically unreadable.",
+        "duration": 11,
+        "contributors": [
+          "David Kestenbaum"
+        ]
+      }
+    ],
+    "published_dates": [
+      "Sun, 27 Dec 2026 00:00:00 +0000"
+    ],
+    "revisions": []
   }
 ]
