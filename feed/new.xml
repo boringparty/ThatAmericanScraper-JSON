@@ -5,12 +5,25 @@
     <link>https://www.thisamericanlife.org</link>
     <description><![CDATA[Only new episodes!]]></description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
     <generator>generateFeed_new.py</generator>
     <itunes:author>This American Life</itunes:author>
     <itunes:summary><![CDATA[Only new episodes!]]></itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://i.imgur.com/JifU3O4.png" />
+    <item>
+      <title><![CDATA[904: There’s a Word for That]]></title>
+      <link>https://www.thisamericanlife.org/904/theres-a-word-for-that</link>
+      <guid isPermaLink="false">https://www.thisamericanlife.org/904/theres-a-word-for-that</guid>
+      <description><![CDATA[The chaos, or the magic, that can come from a single word.]]></description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/d082de6b-9a3b-4309-a6d4-08afe41a8a13/audio/128/default.mp3" length="0" type="audio/mpeg" />
+      <itunes:title><![CDATA[904: There’s a Word for That]]></itunes:title>
+      <itunes:summary><![CDATA[The chaos, or the magic, that can come from a single word.]]></itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>904</itunes:episode>
+      <itunes:image href="https://www.thisamericanlife.org/sites/default/files/styles/large_portrait/public/episodes/images/tal-904-thereawordforthat-daniedrankwalter.jpg?itok=Gx8Nwq8H" />
+    </item>
     <item>
       <title><![CDATA[903: The Big Blob of Compute]]></title>
       <link>https://www.thisamericanlife.org/903/the-big-blob-of-compute</link>
