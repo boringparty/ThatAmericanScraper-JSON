@@ -45712,7 +45712,7 @@
         "number": 0,
         "number_text": "Prologue",
         "title": "Prologue",
-        "summary": "Linda Lutton and her eleven year old daughter Pirecua explain what happened the year Pirecua begged for a gift that she turned out to be allergic to. Linda is a reporter at our home station, WBEZ Chicago.",
+        "summary": "Linda Lutton and her eleven-year-old daughter, Pirecua, explain what happened when Pirecua begged for a gift she turned out to be allergic to.",
         "duration": 6,
         "contributors": [
           "Ira Glass"
@@ -45722,7 +45722,7 @@
         "number": 1,
         "number_text": "Act One",
         "title": "Act One: Christmas in 3-D",
-        "summary": "Maya Gurantz tells the story of Glenn and Laurie Mutchler, who go further than most parents to create a magical Christmas for their kids, Colin, Erica and Adam. Theirs included a family mythology of Santas that had its own logic, with many Santas and a family elf named Jeko, who were never jolly and often thrillingly scary. Maya is the co-host for the podcast, The Sauce .",
+        "summary": "Maya Gurantz tells the story of Glenn and Laurie Mutchler, who go further than most parents to create a magical Christmas for their kids, Colin, Erica and Adam. Their family mythology included Santas with their own logic, with many Santas and a family elf named Jeko, who were never jolly and often thrillingly scary. Maya is the co-host for the podcast, The Sauce .",
         "duration": 20,
         "contributors": [
           "Maya Gurantz"
@@ -45742,7 +45742,7 @@
         "number": 3,
         "number_text": "Act Three",
         "title": "Act Three: Replacement Claus",
-        "summary": "Jonathan Goldstein tells the story of Santa Claus, who, after losing his wife, Martha Claus, sets out to find love once again.  Jonathan is the host of the podcast, Heavyweight .",
+        "summary": "Jonathan Goldstein tells the story of Santa Claus, who, after losing his wife, Martha Claus, sets out to find love once again. Jonathan hosts the podcast, Heavyweight .",
         "duration": 17,
         "contributors": [
           "Jonathan Goldstein"
@@ -45750,7 +45750,64 @@
       }
     ],
     "published_dates": [
-      "Fri, 25 Dec 2020 00:00:00 +0000"
+      "Fri, 25 Dec 2020 00:00:00 +0000",
+      "Sun, 27 Dec 2026 00:00:00 +0000"
+    ],
+    "revisions": [
+      {
+        "timestamp": "Sun, 27 Dec 2026 14:19:45 +0000",
+        "data": {
+          "title": "Lights, Camera, Christmas!",
+          "synopsis": "People going to great lengths to throw a special Christmas for their families.",
+          "acts": [
+            {
+              "number": 0,
+              "number_text": "Prologue",
+              "title": "Prologue",
+              "summary": "Linda Lutton and her eleven year old daughter Pirecua explain what happened the year Pirecua begged for a gift that she turned out to be allergic to. Linda is a reporter at our home station, WBEZ Chicago.",
+              "duration": 6,
+              "contributors": [
+                "Ira Glass"
+              ]
+            },
+            {
+              "number": 1,
+              "number_text": "Act One",
+              "title": "Act One: Christmas in 3-D",
+              "summary": "Maya Gurantz tells the story of Glenn and Laurie Mutchler, who go further than most parents to create a magical Christmas for their kids, Colin, Erica and Adam. Theirs included a family mythology of Santas that had its own logic, with many Santas and a family elf named Jeko, who were never jolly and often thrillingly scary. Maya is the co-host for the podcast, The Sauce .",
+              "duration": 20,
+              "contributors": [
+                "Maya Gurantz"
+              ]
+            },
+            {
+              "number": 2,
+              "number_text": "Act Two",
+              "title": "Act Two: Deer in the Footlights",
+              "summary": "Ira talks with Connie Rex about the deer she and her sisters kidnapped and ended up putting into their school’s Christmas pageant in Woodruff, Utah, in a starring role.",
+              "duration": 11,
+              "contributors": [
+                "Ira Glass"
+              ]
+            },
+            {
+              "number": 3,
+              "number_text": "Act Three",
+              "title": "Act Three: Replacement Claus",
+              "summary": "Jonathan Goldstein tells the story of Santa Claus, who, after losing his wife, Martha Claus, sets out to find love once again.  Jonathan is the host of the podcast, Heavyweight .",
+              "duration": 17,
+              "contributors": [
+                "Jonathan Goldstein"
+              ]
+            }
+          ],
+          "explicit": false,
+          "image": {
+            "url": "https://www.thisamericanlife.org/sites/default/files/styles/uncropped/public/episodes/images/gettyimages-83880107.jpg?itok=jLK4HxTS",
+            "credit": null
+          }
+        }
+      }
     ]
   },
   {
