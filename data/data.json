@@ -14531,8 +14531,8 @@
     "original_air_date": "Fri, 08 Nov 2002 00:00:00 +0000",
     "episode_url": "https://www.thisamericanlife.org/225/home-movies",
     "explicit": false,
-    "synopsis": "Home movies are often all the same—kids on the beach, people getting married, birthday parties—so why do we make and watch so many of them? Maybe it's because the story they show and the story they tell are different. In this show, we bring you five stories that all start with a fairly typical home movie but go on to tell a unique story.",
-    "download": "https://www.thisamericanlife.org/sites/default/files/audio/225/CGAjpp7-gnEtHtBBc0LKkuTwSFGQZwGpPTQAjYNY-bQ/225.mp3",
+    "synopsis": "Most home movies look alike: kids on the beach, weddings, birthday parties. So why do people keep making them and watching them? Maybe because what a home movie shows and what it tells aren't always the same.",
+    "download": "https://npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/4faa0da8-0991-40ba-a1cb-e07c41faa8c4/audio/128/default.mp3",
     "download_clean": null,
     "image": {
       "url": "https://www.thisamericanlife.org/sites/default/files/styles/landscape/public/episodes/images/225.jpg?itok=93iQ7INv",
@@ -14543,7 +14543,7 @@
         "number": 0,
         "number_text": "Prologue",
         "title": "Prologue",
-        "summary": "Host Ira Glass talks with filmmaker Alan Berliner, who for six years collected old home movies he found at thrift stores and garage sales. He says that almost all of them document either rites of passage, like birthdays and weddings, or moments of leisure—the beach is especially big. They show our lives as we'd want them to look, but maybe not as they actually do. Alan Berliner's movie, which he made from his six years of collected video, is called Family Album .",
+        "summary": "Host Ira Glass talks with filmmaker Alan Berliner, who spent six years collecting old home movies from thrift stores and garage sales. Berliner says nearly all of them capture one of two things: rites of passage, like birthdays and weddings, or leisure. The beach comes up a lot. They show our lives as we'd want them to look, but maybe not as they actually do. Alan Berliner's movie, made from six years of collected video, is called Family Album .",
         "duration": 5,
         "contributors": [
           "Ira Glass"
@@ -14553,7 +14553,7 @@
         "number": 1,
         "number_text": "Act One",
         "title": "Act One: The Big Night",
-        "summary": "Jonathan Goldstein made every girl he ever dated watch the home movie of his family's Rosh Hashanah dinner he made when he was 17. He hoped that seeing his family life on film might make the women more sympathetic to his shortcomings. In this story, for the first time, Jonathan shares the Rosh Hashanah video with a national audience. Jonathan's most recent book is I'll Seize the Day Tomorrow",
+        "summary": "When Jonathan Goldstein was 17, he filmed his family's Rosh Hashanah dinner. Afterward, he made every girlfriend he ever had watch it. He hoped that seeing his family on film would make them more forgiving of his shortcomings. Now, for the first time, Jonathan shares the video with a national audience. Jonathan hosts the podcast Heavyweight .",
         "duration": 13,
         "contributors": [
           "Jonathan Goldstein"
@@ -14563,7 +14563,7 @@
         "number": 2,
         "number_text": "Act Two",
         "title": "Act Two: The Kids Stay In The Picture",
-        "summary": "From the time he was a little kid until the time he graduated high school, Darren Stein made movies with his father's video camera. The cast was composed of friends from his street, a suburban cul-de-sac in Encino, California. The sets were their various backyards. The production schedule was every day after school, and all day in the summer. They shot horror movies, action flicks, and even a musical called \"I Have No Friends,\" which Darren wrote soon after being transferred to a new junior high school. Darren is now a real director in Hollywood. Ira talked with him and his frequent childhood leading man, Adam Schell, about what the movies meant to them as kids. Darren and Adam made a documentary about their childhood moviemaking called Put the Camera on Me .",
+        "summary": "From the time he was a little kid until he graduated high school, Darren Stein made movies with his father's video camera. The cast came from his street, a suburban cul-de-sac in Encino, California. The sets were their backyards. The production schedule was every day after school, and all day in the summer. Darren is now a working Hollywood director. Ira talks with him and his longtime childhood leading man, Adam Schell, about what those movies meant to them as kids. Darren and Adam made a documentary about their childhood moviemaking called Put the Camera on Me .",
         "duration": 12,
         "contributors": [
           "Ira Glass"
@@ -14572,27 +14572,17 @@
       {
         "number": 3,
         "number_text": "Act Three",
-        "title": "Act Three: A Half-Million Home Videos Can't Be Wrong",
-        "summary": "The TV show America's Funniest Home Videos has an archive of over half-a-million video clips. Ira talks with Todd Thicke, the show's co-executive producer, and Trace Beaulieu and Mike Palleschi, two of the show's writers, about what all that footage tells them about Americans that the rest of us don't know.",
-        "duration": 5,
-        "contributors": [
-          "Ira Glass"
-        ]
-      },
-      {
-        "number": 4,
-        "number_text": "Act Four",
-        "title": "Act Four: The Cinema Of Upward Mobility",
-        "summary": "Home movies usually don't have much of a plot—one of the many ways they differ from Hollywood movies. But reporter Susan Burton has a lifetime of home movies, which together describe a very Hollywood plot, about how she remade herself from a friendless nerd into a popular girl.",
+        "title": "Act Three: The Cinema Of Upward Mobility",
+        "summary": "Most home movies don't have much of a plot. Reporter Susan Burton's do. Taken together, a lifetime of her home movies traces a very Hollywood plot: how she remade herself from a friendless nerd into a popular girl.",
         "duration": 12,
         "contributors": [
           "Susan Burton"
         ]
       },
       {
-        "number": 5,
-        "number_text": "Act Five",
-        "title": "Act Five: Just Shoot Me",
+        "number": 4,
+        "number_text": "Act Four",
+        "title": "Act Four: Just Shoot Me",
         "summary": "David Sedaris tells a story about his mother who hated home movies, and how his brothers and sisters came to appreciate them. David's the author of several books, including When You Are Engulfed in Flames .",
         "duration": 6,
         "contributors": [
@@ -14601,7 +14591,91 @@
       }
     ],
     "published_dates": [
-      "Fri, 08 Nov 2002 00:00:00 +0000"
+      "Fri, 08 Nov 2002 00:00:00 +0000",
+      "Sun, 03 Jan 2027 00:00:00 +0000"
+    ],
+    "revisions": [
+      {
+        "timestamp": "Mon, 28 Dec 2026 03:08:31 +0000",
+        "data": {
+          "title": "Home Movies",
+          "synopsis": "Home movies are often all the same—kids on the beach, people getting married, birthday parties—so why do we make and watch so many of them? Maybe it's because the story they show and the story they tell are different. In this show, we bring you five stories that all start with a fairly typical home movie but go on to tell a unique story.",
+          "acts": [
+            {
+              "number": 0,
+              "number_text": "Prologue",
+              "title": "Prologue",
+              "summary": "Host Ira Glass talks with filmmaker Alan Berliner, who for six years collected old home movies he found at thrift stores and garage sales. He says that almost all of them document either rites of passage, like birthdays and weddings, or moments of leisure—the beach is especially big. They show our lives as we'd want them to look, but maybe not as they actually do. Alan Berliner's movie, which he made from his six years of collected video, is called Family Album .",
+              "duration": 5,
+              "contributors": [
+                "Ira Glass"
+              ]
+            },
+            {
+              "number": 1,
+              "number_text": "Act One",
+              "title": "Act One: The Big Night",
+              "summary": "Jonathan Goldstein made every girl he ever dated watch the home movie of his family's Rosh Hashanah dinner he made when he was 17. He hoped that seeing his family life on film might make the women more sympathetic to his shortcomings. In this story, for the first time, Jonathan shares the Rosh Hashanah video with a national audience. Jonathan's most recent book is I'll Seize the Day Tomorrow",
+              "duration": 13,
+              "contributors": [
+                "Jonathan Goldstein"
+              ]
+            },
+            {
+              "number": 2,
+              "number_text": "Act Two",
+              "title": "Act Two: The Kids Stay In The Picture",
+              "summary": "From the time he was a little kid until the time he graduated high school, Darren Stein made movies with his father's video camera. The cast was composed of friends from his street, a suburban cul-de-sac in Encino, California. The sets were their various backyards. The production schedule was every day after school, and all day in the summer. They shot horror movies, action flicks, and even a musical called \"I Have No Friends,\" which Darren wrote soon after being transferred to a new junior high school. Darren is now a real director in Hollywood. Ira talked with him and his frequent childhood leading man, Adam Schell, about what the movies meant to them as kids. Darren and Adam made a documentary about their childhood moviemaking called Put the Camera on Me .",
+              "duration": 12,
+              "contributors": [
+                "Ira Glass"
+              ]
+            },
+            {
+              "number": 3,
+              "number_text": "Act Three",
+              "title": "Act Three: A Half-Million Home Videos Can't Be Wrong",
+              "summary": "The TV show America's Funniest Home Videos has an archive of over half-a-million video clips. Ira talks with Todd Thicke, the show's co-executive producer, and Trace Beaulieu and Mike Palleschi, two of the show's writers, about what all that footage tells them about Americans that the rest of us don't know.",
+              "duration": 5,
+              "contributors": [
+                "Ira Glass"
+              ]
+            },
+            {
+              "number": 4,
+              "number_text": "Act Four",
+              "title": "Act Four: The Cinema Of Upward Mobility",
+              "summary": "Home movies usually don't have much of a plot—one of the many ways they differ from Hollywood movies. But reporter Susan Burton has a lifetime of home movies, which together describe a very Hollywood plot, about how she remade herself from a friendless nerd into a popular girl.",
+              "duration": 12,
+              "contributors": [
+                "Susan Burton"
+              ]
+            },
+            {
+              "number": 5,
+              "number_text": "Act Five",
+              "title": "Act Five: Just Shoot Me",
+              "summary": "David Sedaris tells a story about his mother who hated home movies, and how his brothers and sisters came to appreciate them. David's the author of several books, including When You Are Engulfed in Flames .",
+              "duration": 6,
+              "contributors": [
+                "David Sedaris"
+              ]
+            }
+          ],
+          "explicit": false,
+          "image": {
+            "url": "https://www.thisamericanlife.org/sites/default/files/styles/landscape/public/episodes/images/225.jpg?itok=93iQ7INv",
+            "credit": "Les Chatfield"
+          }
+        }
+      }
+    ],
+    "audio_url_history": [
+      {
+        "type": "download",
+        "url": "https://www.thisamericanlife.org/sites/default/files/audio/225/CGAjpp7-gnEtHtBBc0LKkuTwSFGQZwGpPTQAjYNY-bQ/225.mp3",
+        "observed_at": "Mon, 28 Dec 2026 03:08:31 +0000"
+      }
     ]
   },
   {
